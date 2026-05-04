@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "928702691541",
+    "project_id": "zelo-app-25362",
+    "storage_bucket": "zelo-app-25362.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928702691541:android:1bdc1748d6d0c3bd590a5c",
+        "android_client_info": {
+          "package_name": "com.anonymous.zelo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "928702691541-hn2g53en2bsbnqvqfvn2egtjntilo5sm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnCX0RflPKvujdhMg-n64m_DMWb3T4JWg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "928702691541-hn2g53en2bsbnqvqfvn2egtjntilo5sm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
